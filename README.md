@@ -3,12 +3,12 @@
 A basic AWS DDNS client in bash, with a systemd `@.service` file, and a basic
 installation script.
 
----
-
 ## Prerequisites
 
 - System tools required are `bash`, `curl`, `dig`;
 - Also, `aws-cli` installed and configured, either for root or a user.
+
+---
 
 ## Installation
 
