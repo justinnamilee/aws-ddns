@@ -1,7 +1,7 @@
 # aws-ddns
 
 A basic AWS DDNS client in bash, with a systemd `@.service` file, and a basic
-installer.
+installation script.
 
 ---
 
@@ -21,7 +21,7 @@ installer.
 ### The Install Script
 
 This install script assumes that `aws-cli` is configured on the `root` account
-of your system.  It installs the bash script `/usr/local/sbin`, and the service
+of your system.  It installs the bash script in `/usr/local/sbin`, and the service
 in `/etc/systemd/system`.  It looks for configurations in `/etc/default`.
 
 - Create at least one config,
