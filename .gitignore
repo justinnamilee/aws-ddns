@@ -1,0 +1,3 @@
+aws-ddns@*
+!aws-ddns@example
+!aws-ddns@.service
